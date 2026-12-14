@@ -54,11 +54,10 @@
 <div class="page">
 
 <header>
-  <img src="photo.jpeg" alt="Nameeskhan">
   <div>
     <h1>NAMEESKHAN</h1>
-    <div class="title">IT Support Engineer | Technical Support</div>
-    <div class="meta">9+ Years · Dubai, UAE · Open to Relocation</div>
+    <div class="title">IT Support Engineer | Technical Support Engineer</div>
+    <div class="meta">10+ Years · Dubai, UAE · Open to Relocation</div>
   </div>
   <div class="contact">
     📞 +971 544 599 756<br>
