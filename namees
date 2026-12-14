@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Professional CV</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f6fa;
+      color: #252535;
+      line-height: 1.6;
+    }
+    header {
+      background: #20243a;
+      color: white;
+      text-align: center;
+      padding: 75px 20px;
+    }
+    h1 { margin-bottom: 5px; }
+    section {
+      max-width: 850px;
+      margin: 25px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 12px;
+    }
+    h2 { color: #6142a0; }
+    .button {
+      display: inline-block;
+      background: #7654c1;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    @media(max-width: 900px) {
+      section { margin: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Your Full Name</h1>
+    <p>Digital Marketing & E-Commerce Professional</p>
+    <a class="button" href="cv.pdf" download>
+      Download My CV
+    </a>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>Write your professional summary here.</p>
+  </section>
+
+  <section>
+    <h2>Work Experience</h2>
+    <h3>Job Title | Company</h3>
+    <p>Describe your responsibilities and achievements.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <p>Digital Marketing | E-Commerce | Analytics</p>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <p>Add your featured projects and achievements.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Email: yourname@example.com</p>
+  </section>
+</body>
+</html>
