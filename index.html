@@ -38,7 +38,7 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,su
 
 <style>
 #space{position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
-.circuit{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.9;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cg fill='none' stroke='%2322e5ff' stroke-opacity='.22' stroke-width='1'%3E%3Cpath d='M0 40h60l20 20h60M120 0v30l20 20v70M240 150h-50l-20 20v70M30 240v-60l20-20h40M200 0v60l-20 20'/%3E%3C/g%3E%3Cg fill='%23a259ff' fill-opacity='.35'%3E%3Ccircle cx='140' cy='60' r='2.5'/%3E%3Ccircle cx='140' cy='120' r='2.5'/%3E%3Ccircle cx='90' cy='160' r='2.5'/%3E%3Ccircle cx='170' cy='170' r='2.5'/%3E%3Ccircle cx='180' cy='80' r='2.5'/%3E%3C/g%3E%3C/svg%3E");-webkit-mask-image:linear-gradient(#000,transparent 70%);mask-image:linear-gradient(#000,transparent 70%)}
+.circuit{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.9;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cg fill='none' stroke='%2322e5ff' stroke-opacity='.22' stroke-width='1'%3E%3Cpath d='M0 40h60l20 20h60M120 0v30l20 20v70M240 150h-50l-20 20v70M30 240v-60l20-20h40M200 0v60l-20 20'/%3E%3C/g%3E%3Cg fill='%23a259ff' fill-opacity='.35'%3E%3Ccircle cx='140' cy='60' r='2.5'/%3E%3Ccircle cx='140' cy='120' r='2.5'/%3E%3Ccircle cx='90' cy='160' r='2.5'/%3E%3Ccircle cx='190' cy='190' r='2.5'/%3E%3Ccircle cx='180' cy='80' r='2.5'/%3E%3C/g%3E%3C/svg%3E");-webkit-mask-image:linear-gradient(#000,transparent 70%);mask-image:linear-gradient(#000,transparent 70%)}
 .nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.85);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--edge)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;font:700 17px "Open Sans",sans-serif;text-decoration:none;color:var(--ink)}
@@ -103,7 +103,7 @@ header.band{padding-bottom:clamp(16px,2vw,28px)}#focus{padding-top:clamp(20px,2.
       </div>
     </div>
     <div>
-      <div class="term" role="img" aria-label="A glowing terminal window that types out IT and AI operations commands: checking FortiGate VPN tunnels across 170+ branches, syncing Dynamics 365 channel databases, scanning endpoints, running the Browsbot AI agent, automating new-joiner onboarding, and loading the next career step, AI Engineer.">
+      <div class="term" role="img" aria-label="A glowing terminal window that types out IT and AI operations commands: checking FortiGate VPN tunnels across 190+ branches, syncing Dynamics 365 channel databases, scanning endpoints, running the Browsbot AI agent, automating new-joiner onboarding, and loading the next career step, AI Engineer.">
         <div class="tbar"><i style="--c:#ff5f6d"></i><i style="--c:#ffc66d"></i><i style="--c:#67f5bd"></i><span>namees@ai-ops: ~</span></div>
         <div class="tbody" id="tbody" aria-hidden="true"></div>
         <div class="tstat"><span><b>●</b> online</span><span>branches <b>170+</b></span><span>stores <b>105+</b></span><span>experience <b>10y</b></span><span>next <b>AI</b></span></div>
@@ -451,7 +451,7 @@ const SCRIPT=[
 ];
 const MAXL=14;
 const esc2=v=>String(v).replace(/[&<>]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m]));
-const lineHTML=([k,txt])=>k==='$'?`<span class="pr">sasi@ai-ops:~$</span> <span class="cmd">${esc2(txt)}</span>`:`<span class="${k}">${esc2(txt)}</span>`;
+const lineHTML=([k,txt])=>k==='$'?`<span class="pr">nameesops:~$</span> <span class="cmd">${esc2(txt)}</span>`:`<span class="${k}">${esc2(txt)}</span>`;
 const push=html=>{const d=document.createElement('div');d.innerHTML=html;tb.appendChild(d);while(tb.children.length>MAXL)tb.firstChild.remove();return d};
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 let heroOn=true;
@@ -466,7 +466,7 @@ if(!still)(async()=>{
     for(let i=start;i<SCRIPT.length;i++){const l=SCRIPT[i];
       await until();
       if(l[0]==='$'){
-        const d=push('<span class="pr">sasi@ai-ops:~$</span> <span class="cmd"></span><span class="caret"></span>');const c=d.querySelector('.cmd');
+        const d=push('<span class="pr">nameesops:~$</span> <span class="cmd"></span><span class="caret"></span>');const c=d.querySelector('.cmd');
         await wait(450);
         for(const ch of l[1]){c.textContent+=ch;await wait(28+Math.random()*45)}
         await wait(260);d.querySelector('.caret').remove();
